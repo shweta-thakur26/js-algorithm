@@ -21,7 +21,7 @@ function findMinimum(arr) {
 }
 
 // Example
-const numbers = [12, 35, 7, 89, 23, 53];
+const numbers = [12, 35, 7, 89, 23, 53, 62];
 
 console.log("Minimum Element:", findMinimum(numbers));
 
