@@ -35,7 +35,7 @@ function longestSubarrayWithSumK(arr, k) {
 }
 
 // Example Usage
-const arr = [10, 5, 2, 7, 1, 9, 5, 7, 9, 4;
+const arr = [10, 5, 2, 7, 1, 9, 5, 7, 9, 4];
 const k = 15;
 
 console.log("Longest Subarray Length:", longestSubarrayWithSumK(arr, k)); // 4
