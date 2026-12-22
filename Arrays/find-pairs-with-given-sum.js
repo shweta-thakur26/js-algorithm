@@ -15,7 +15,7 @@ function findPairs(arr, target) {
     return result;
 }
 
-const arr = [2, 7, 11, 15, 3, 6, 23, 12];
+const arr = [2, 7, 11, 15, 3, 6, 23, 12, 7];
 const target = 9;
 
 console.log(findPairs(arr, target));
