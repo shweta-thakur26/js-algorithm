@@ -41,6 +41,6 @@ function maxArea(height) {
 }
 
 // Example
-const height = [1, 8, 6, 2, 5, 4, 8, 3, 7];
+const height = [1, 8, 6, 2, 5, 4, 8, 3, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20];
 
 console.log(maxArea(height)); // 49
