@@ -55,7 +55,9 @@ console.log(
     matchReplacement("fool3e7bar", "leet", [
         ["e", "3"],
         ["t", "7"],
-        ["t", "8"]
+        ["t", "8"],
+        ["d", "b"],
+        ["p", "b"]
     ])
 ); // true
 
