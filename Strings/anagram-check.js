@@ -16,6 +16,5 @@ function isAnagram(str1, str2) {
 console.log(isAnagram("listen", "silent")); // true
 console.log(isAnagram("Dormitory", "Dirty room")); // true
 console.log(isAnagram("hello", "world")); // false
-console.log(isAnagram("The Morse Code", "Here come dots")); // true
 
 module.exports = isAnagram;
